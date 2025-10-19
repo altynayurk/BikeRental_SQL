@@ -1,0 +1,5 @@
+{
+    "dataworkspace.excludedProjects": [
+        "Bike_Rental/DatabaseProjectBikeRental/DatabaseProjectBikeRental.sqlproj"
+    ]
+}
